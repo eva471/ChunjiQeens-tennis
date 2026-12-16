@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>하남여성회 경기이사 전용 테니스 대진표 생성기</title>
+    <title>천지퀸즈 경기이사 전용 테니스 대진표 생성기</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
     <script>
@@ -12,14 +12,14 @@
                 extend: {
                     fontFamily: { sans: ['"Noto Sans KR"', 'Inter', 'sans-serif'] },
                     colors: {
-                        court: { light: '#F4F7FB', DEFAULT: '#11224E', dark: '#0A1533', accent: '#1D4ED8' }
+                        court: { light: '#F8F7F4', DEFAULT: '#0F1E36', dark: '#091324', accent: '#C59B43' }
                     }
                 }
             }
         }
     </script>
     <style>
-        body { -webkit-tap-highlight-color: transparent; background-color: #F4F7FB; }
+        body { -webkit-tap-highlight-color: transparent; background-color: #F8F7F4; }
         .btn-press:active { transform: scale(0.97); }
         ::-webkit-scrollbar { width: 6px; height: 6px; }
         ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 9999px; }
@@ -31,26 +31,26 @@
         <div class="max-w-xl mx-auto px-3 sm:px-4 pt-3.5 pb-3 flex items-center justify-between gap-2">
             <div class="flex items-center gap-2.5 min-w-0">
                 <div class="bg-white rounded-xl p-1 shadow-sm shrink-0 flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11">
-                    <!-- 하남여성회 네이비·골드 방패 공식 엠블럼 SVG -->
                     <svg id="header-club-svg" viewBox="0 0 120 120" class="w-8 h-8 sm:w-9 sm:h-9" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M18 22 L60 12 L102 22 L102 58 C102 86 60 108 60 108 C60 108 18 86 18 58 Z" fill="#F8F7F2" stroke="#11224E" stroke-width="5"/>
-                        <path d="M24 27 L60 18 L96 27 L96 57 C96 81 60 101 60 101 C60 101 24 81 24 57 Z" fill="none" stroke="#D4AF37" stroke-width="3"/>
-                        <path d="M27 64 L93 64 C90 82 60 98 60 98 C60 98 30 82 27 64 Z" fill="#1D4ED8"/>
-                        <line x1="60" y1="64" x2="60" y2="95" stroke="#FFFFFF" stroke-width="2"/>
-                        <line x1="33" y1="76" x2="87" y2="76" stroke="#FFFFFF" stroke-width="2"/>
-                        <rect x="27" y="54" width="66" height="10" fill="none" stroke="#11224E" stroke-width="2"/>
-                        <line x1="27" y1="59" x2="93" y2="59" stroke="#11224E" stroke-width="1"/>
-                        <rect x="38" y="30" width="11" height="44" fill="#11224E"/>
-                        <rect x="71" y="30" width="11" height="44" fill="#11224E"/>
-                        <rect x="49" y="48" width="22" height="7" fill="#11224E"/>
-                        <path d="M28 72 Q68 54 94 24 Q74 60 28 72 Z" fill="#D4AF37"/>
-                        <circle cx="94" cy="14" r="9.5" fill="#D4AF37" stroke="#FFFFFF" stroke-width="1.5"/>
-                        <path d="M88 8 Q94 14 88 20 M100 8 Q94 14 100 20" fill="none" stroke="#FFFFFF" stroke-width="1.3"/>
+                        <circle cx="60" cy="60" r="55" fill="#FFFFFF" stroke="#C59B43" stroke-width="4.5"/>
+                        <circle cx="60" cy="60" r="49" fill="none" stroke="#C59B43" stroke-width="1.5"/>
+                        <path d="M44 37 L41 24 L52 31 L60 20 L68 31 L79 24 L76 37 Z" fill="#C59B43"/>
+                        <rect x="44" y="38.5" width="32" height="2.5" rx="1" fill="#C59B43"/>
+                        <circle cx="41" cy="22" r="2" fill="#C59B43"/>
+                        <circle cx="60" cy="18" r="2.2" fill="#C59B43"/>
+                        <circle cx="79" cy="22" r="2" fill="#C59B43"/>
+                        <text x="60" y="51" text-anchor="middle" fill="#0F1E36" font-size="8.5" font-weight="700" letter-spacing="2.5" font-family="serif">CHUNJI</text>
+                        <text x="60" y="70" text-anchor="middle" fill="#0F1E36" font-size="18.5" font-weight="900" font-family="serif">QUEENS</text>
+                        <circle cx="60" cy="83" r="6" fill="#C59B43"/>
+                        <path d="M56 78.5 Q60 83 56 87.5 M64 78.5 Q60 83 64 87.5" fill="none" stroke="#FFFFFF" stroke-width="1.2"/>
+                        <line x1="34" y1="83" x2="50" y2="83" stroke="#C59B43" stroke-width="1.5"/>
+                        <line x1="70" y1="83" x2="86" y2="83" stroke="#C59B43" stroke-width="1.5"/>
+                        <text x="60" y="97" text-anchor="middle" fill="#0F1E36" font-size="6.8" font-weight="700" letter-spacing="1.5" font-family="sans-serif">TENNIS CLUB</text>
                     </svg>
                 </div>
                 <div class="min-w-0">
-                    <h1 id="header-club-title" class="text-base sm:text-xl font-black tracking-tight leading-tight truncate">하남여성회 테니스</h1>
-                    <p class="text-[11px] sm:text-xs text-blue-100 font-medium truncate">경기이사 전용 · 게스트 · 대회·청백전</p>
+                    <h1 id="header-club-title" class="text-base sm:text-xl font-black tracking-tight leading-tight truncate">천지퀸즈 테니스</h1>
+                    <p class="text-[11px] sm:text-xs text-amber-100 font-medium truncate">경기이사 전용 · 게스트 · 대회·청백전</p>
                 </div>
             </div>
             <div class="flex items-center gap-1.5 shrink-0">
@@ -64,8 +64,8 @@
             <button id="tab-btn-match" onclick="switchTab('match')" class="py-3 text-sm sm:text-base font-black text-center border-b-4 border-[#FEE500] text-white bg-white/10 transition flex items-center justify-center">
                 🎾 대진표 짜기
             </button>
-            <button id="tab-btn-members" onclick="switchTab('members')" class="py-3 text-sm sm:text-base font-bold text-center border-b-4 border-transparent text-blue-100 hover:text-white transition flex items-center justify-center">
-                👥 회원관리 (<span id="header-total-members">27</span>)
+            <button id="tab-btn-members" onclick="switchTab('members')" class="py-3 text-sm sm:text-base font-bold text-center border-b-4 border-transparent text-amber-100 hover:text-white transition flex items-center justify-center">
+                👥 회원관리 (<span id="header-total-members">15</span>)
             </button>
         </nav>
     </header>
@@ -84,7 +84,7 @@
                     </div>
                     <div class="grid grid-cols-2 sm:flex sm:flex-wrap gap-1.5">
                         <button type="button" onclick="openSaveLoadModal()" class="text-xs font-extrabold bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-300 px-2.5 py-2 rounded-lg transition btn-press text-center">💾 저장/불러오기</button>
-                        <button type="button" onclick="switchTab('members')" class="text-xs font-extrabold bg-blue-50 hover:bg-blue-100 text-court border border-court/30 px-2.5 py-2 rounded-lg transition btn-press text-center">+ 참석자 수정</button>
+                        <button type="button" onclick="switchTab('members')" class="text-xs font-extrabold bg-amber-50 hover:bg-amber-100 text-court border border-court/30 px-2.5 py-2 rounded-lg transition btn-press text-center">+ 참석자 수정</button>
                         <button type="button" onclick="resetArrivalOrder()" class="text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 px-2.5 py-2 rounded-lg transition btn-press text-center">순번 초기화</button>
                         <button type="button" onclick="resetTodaySession()" class="text-xs font-bold bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 px-2.5 py-2 rounded-lg transition btn-press text-center">새 모임</button>
                     </div>
@@ -149,6 +149,7 @@
                     </div>
                 </div>
 
+                <!-- 청백전·대회 스코어 바로가기 (대회 날에만 필요 시 열기) -->
                 <div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
                     <span class="text-xs font-bold text-slate-500">🚩 월례대회·청백전 날이신가요?</span>
                     <button type="button" onclick="openTournamentModal('cb')" class="text-xs font-black bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border border-indigo-200 px-3 py-1.5 rounded-xl transition btn-press">
@@ -204,21 +205,21 @@
                     <div class="space-y-2.5">
                         <label class="cursor-pointer block">
                             <input type="radio" name="matchMode" value="arrival" checked class="peer sr-only">
-                            <div class="p-3.5 rounded-xl border-2 border-slate-200 peer-checked:border-court peer-checked:bg-blue-50/70 transition">
+                            <div class="p-3.5 rounded-xl border-2 border-slate-200 peer-checked:border-court peer-checked:bg-amber-50/60 transition">
                                 <div class="font-extrabold text-base text-slate-900">⏱️ 1R 도착순 배정 → 2R부터 같은 조(A/B) 우선 배정</div>
                                 <p class="text-xs text-slate-600 mt-1">1라운드는 도착(터치) 순번대로 배정하고, 2라운드부터는 같은 조(A/B)끼리 우선 편성합니다.</p>
                             </div>
                         </label>
                         <label class="cursor-pointer block">
                             <input type="radio" name="matchMode" value="separate" class="peer sr-only">
-                            <div class="p-3.5 rounded-xl border-2 border-slate-200 peer-checked:border-court peer-checked:bg-blue-50/70 transition">
+                            <div class="p-3.5 rounded-xl border-2 border-slate-200 peer-checked:border-court peer-checked:bg-amber-50/60 transition">
                                 <div class="font-extrabold text-base text-slate-900">🔵🟡 처음부터 같은 조(A/B) 우선 배정</div>
                                 <p class="text-xs text-slate-600 mt-1">1라운드부터 A조끼리, B조끼리 우선 편성하고 연속 휴식을 방지합니다.</p>
                             </div>
                         </label>
                         <label class="cursor-pointer block">
                             <input type="radio" name="matchMode" value="mixed" class="peer sr-only">
-                            <div class="p-3.5 rounded-xl border-2 border-slate-200 peer-checked:border-court peer-checked:bg-blue-50/70 transition">
+                            <div class="p-3.5 rounded-xl border-2 border-slate-200 peer-checked:border-court peer-checked:bg-amber-50/60 transition">
                                 <div class="font-extrabold text-base text-slate-900">🤝 A/B 구분 없이 전체 랜덤 혼합</div>
                                 <p class="text-xs text-slate-600 mt-1">A조와 B조 구분 없이 전체 참석자를 고르게 섞어 파트너 중복과 휴식을 최소화합니다.</p>
                             </div>
@@ -226,7 +227,7 @@
                     </div>
                 </div>
 
-                <button type="button" onclick="generateSchedule(false)" class="w-full bg-court hover:bg-court-dark text-white text-lg font-black py-4 rounded-2xl shadow-lg shadow-blue-950/20 transition btn-press flex items-center justify-center gap-2">
+                <button type="button" onclick="generateSchedule(false)" class="w-full bg-court hover:bg-court-dark text-white text-lg font-black py-4 rounded-2xl shadow-lg shadow-slate-900/20 transition btn-press flex items-center justify-center gap-2">
                     <span>🎾 대진표 자동 생성하기</span>
                 </button>
             </section>
@@ -283,17 +284,17 @@
             <section class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-4 sm:p-5">
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
                     <div>
-                        <h2 class="text-lg font-extrabold text-slate-900"><span id="member-list-club-label">하남여성회</span> 회원 명단</h2>
+                        <h2 class="text-lg font-extrabold text-slate-900"><span id="member-list-club-label">천지퀸즈</span> 회원 명단</h2>
                         <p class="text-xs text-slate-500 mt-0.5">회원 이름을 터치해 출석 체크 후 대진표 짜기로 바로 보낼 수 있습니다</p>
                     </div>
                     <div class="flex flex-wrap gap-1.5">
-                        <button type="button" onclick="loadSampleMembers()" class="text-xs font-bold bg-blue-50 hover:bg-blue-100 text-court border border-court/30 px-3 py-1.5 rounded-lg transition btn-press">🔄 기본 명단 27명 복원</button>
+                        <button type="button" onclick="loadSampleMembers()" class="text-xs font-bold bg-amber-50 hover:bg-amber-100 text-court border border-court/30 px-3 py-1.5 rounded-lg transition btn-press">🔄 기본 명단 15명 복원</button>
                         <button type="button" onclick="exportMemberList()" class="text-xs font-bold bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200 px-3 py-1.5 rounded-lg transition btn-press">📤 명단 복사</button>
                         <button type="button" onclick="confirmClearAllMembers()" class="text-xs font-bold bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 px-3 py-1.5 rounded-lg transition btn-press">전체 비우기</button>
                     </div>
                 </div>
 
-                <div class="bg-blue-50/90 border border-blue-300/90 rounded-xl p-2.5 mb-3 flex flex-wrap items-center justify-between gap-2">
+                <div class="bg-amber-50/90 border border-amber-300/90 rounded-xl p-2.5 mb-3 flex flex-wrap items-center justify-between gap-2">
                     <div class="flex items-center gap-1.5">
                         <button type="button" onclick="toggleAllAttendance(true)" class="text-xs font-bold bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 px-2.5 py-1.5 rounded-lg transition btn-press">전체선택</button>
                         <button type="button" onclick="toggleAllAttendance(false)" class="text-xs font-bold bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 px-2.5 py-1.5 rounded-lg transition btn-press">선택해제</button>
@@ -318,7 +319,7 @@
                         <input type="text" id="member-search-input" oninput="renderMemberManageList()" placeholder="이름 검색 (예: 홍진경)" class="w-full text-sm font-bold border-2 border-slate-200 rounded-xl pl-8 pr-7 py-2 bg-slate-50/70 focus:bg-white focus:outline-none focus:border-court">
                         <button type="button" id="member-search-clear" onclick="clearMemberSearch()" class="hidden absolute right-2 top-1/2 -translate-y-1/2 w-5 h-5 rounded-full bg-slate-200 hover:bg-slate-300 text-slate-600 text-xs font-black flex items-center justify-center">✕</button>
                     </div>
-                    <button type="button" id="member-sort-toggle-btn" onclick="toggleMemberSortMode()" class="text-xs font-extrabold bg-blue-50 hover:bg-blue-100 text-court border border-court/30 px-2.5 py-2.5 rounded-xl whitespace-nowrap transition btn-press shrink-0">
+                    <button type="button" id="member-sort-toggle-btn" onclick="toggleMemberSortMode()" class="text-xs font-extrabold bg-amber-50 hover:bg-amber-100 text-court border border-court/30 px-2.5 py-2.5 rounded-xl whitespace-nowrap transition btn-press shrink-0">
                         🔤 전체 가나다
                     </button>
                 </div>
@@ -348,11 +349,11 @@
 
             <section class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-4 sm:p-5">
                 <h2 class="text-lg font-extrabold text-slate-900 mb-1">📋 명단 한 번에 붙여넣기 (골라서 등록·제외)</h2>
-                <p class="text-xs text-slate-500 mb-2.5">예시: <code class="bg-slate-100 px-1.5 py-0.5 rounded font-bold text-slate-700">홍진경(A), 이명숙(B)</code> 형태로 붙여넣은 뒤 원하는 사람만 골라 등록하거나 명단에서 뺄 수 있습니다.</p>
+                <p class="text-xs text-slate-500 mb-2.5">예시: <code class="bg-slate-100 px-1.5 py-0.5 rounded font-bold text-slate-700">홍진경(A), 이현경(B)</code> 형태로 붙여넣은 뒤 원하는 사람만 골라 등록하거나 명단에서 뺄 수 있습니다.</p>
                 <textarea id="bulk-member-input" rows="3" placeholder="여기에 명단을 붙여넣으세요..." class="w-full text-sm border-2 border-slate-200 rounded-xl p-3 focus:outline-none focus:border-court mb-2.5"></textarea>
                 <div class="grid grid-cols-2 gap-2">
                     <button type="button" onclick="previewBulkMembers()" class="w-full bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold text-sm py-3 rounded-xl transition btn-press">🔍 미리보기 (골라서 선택)</button>
-                    <button type="button" onclick="bulkImportMembers()" class="w-full bg-blue-50 hover:bg-blue-100 text-court border border-court/30 font-extrabold text-sm py-3 rounded-xl transition btn-press">전체 일괄 등록</button>
+                    <button type="button" onclick="bulkImportMembers()" class="w-full bg-amber-50 hover:bg-amber-100 text-court border border-court/30 font-extrabold text-sm py-3 rounded-xl transition btn-press">전체 일괄 등록</button>
                 </div>
 
                 <div id="bulk-preview-box" class="hidden mt-3 pt-3 border-t border-slate-200 space-y-2.5">
@@ -379,7 +380,7 @@
             <div class="px-4 py-3 bg-court text-white flex items-center justify-between gap-2 shrink-0">
                 <div class="min-w-0">
                     <h3 class="text-base sm:text-lg font-black truncate">🏆 월례대회 · 스코어 & 청백전</h3>
-                    <p class="text-[11px] text-blue-100 truncate">원터치 점수 입력 · 자동 저장 및 대회별 기록 보관</p>
+                    <p class="text-[11px] text-amber-100 truncate">원터치 점수 입력 · 자동 저장 및 대회별 기록 보관</p>
                 </div>
                 <div class="flex items-center gap-1.5 shrink-0">
                     <button type="button" onclick="toggleTournamentSaveDrawer()" class="text-xs font-black bg-[#FEE500] hover:bg-[#FDD835] text-[#191919] px-2.5 py-1.5 rounded-xl shadow-2xs transition btn-press whitespace-nowrap">
@@ -390,13 +391,13 @@
             </div>
 
             <!-- 월례대회·청백전 전용 저장/불러오기 서랍 -->
-            <div id="tournament-save-drawer" class="hidden bg-blue-50 border-b border-blue-200 p-3.5 space-y-2.5 shrink-0">
+            <div id="tournament-save-drawer" class="hidden bg-amber-50 border-b border-amber-200 p-3.5 space-y-2.5 shrink-0">
                 <div class="flex items-center justify-between">
                     <span class="text-xs font-black text-court">📁 월례대회 · 청백전 전용 기록 보관함 (최근 15개)</span>
                     <button type="button" onclick="toggleTournamentSaveDrawer()" class="text-xs font-bold text-slate-500 hover:text-slate-800">접기 ▲</button>
                 </div>
                 <div class="flex gap-1.5">
-                    <input type="text" id="tourn-save-title-input" placeholder="대회명 입력 (예: 12월 월례대회, 송년 청백전)" class="flex-1 text-xs font-bold border border-blue-300 rounded-lg px-2.5 py-2 bg-white focus:outline-none focus:border-court">
+                    <input type="text" id="tourn-save-title-input" placeholder="대회명 입력 (예: 12월 월례대회, 송년 청백전)" class="flex-1 text-xs font-bold border border-amber-300 rounded-lg px-2.5 py-2 bg-white focus:outline-none focus:border-court">
                     <button type="button" onclick="saveTournamentRecord()" class="bg-court hover:bg-court-dark text-white text-xs font-black px-3 py-2 rounded-lg whitespace-nowrap transition btn-press">
                         💾 대회 저장
                     </button>
@@ -441,7 +442,7 @@
                                     <h2 class="text-base sm:text-lg font-extrabold text-slate-900">🏆 실시간 대회 순위표 보기</h2>
                                     <p class="text-xs text-slate-500">승 3점 · 무 1점 · 패 0점 (터치해서 열기/닫기)</p>
                                 </div>
-                                <span id="standings-toggle-arrow" class="text-xs font-black bg-blue-50 text-court border border-court/25 px-3 py-1.5 rounded-xl shrink-0">▼ 펼치기</span>
+                                <span id="standings-toggle-arrow" class="text-xs font-black bg-amber-50 text-court border border-court/25 px-3 py-1.5 rounded-xl shrink-0">▼ 펼치기</span>
                             </button>
 
                             <div id="tournament-standings-collapsible" class="hidden pt-2 border-t border-slate-100 space-y-3">
@@ -543,7 +544,7 @@
                                         <h2 class="text-base sm:text-lg font-extrabold text-slate-900">🏆 청·백전 성적·순위표 보기</h2>
                                         <p class="text-xs text-slate-500">팀 승리 현황 및 개인 성적 (터치해서 열기/닫기)</p>
                                     </div>
-                                    <span id="cb-standings-toggle-arrow" class="text-xs font-black bg-blue-50 text-court border border-court/25 px-3 py-1.5 rounded-xl shrink-0">▼ 펼치기</span>
+                                    <span id="cb-standings-toggle-arrow" class="text-xs font-black bg-amber-50 text-court border border-court/25 px-3 py-1.5 rounded-xl shrink-0">▼ 펼치기</span>
                                 </button>
 
                                 <div id="cb-standings-collapsible" class="hidden pt-2 border-t border-slate-100 space-y-3">
@@ -700,7 +701,7 @@
             </div>
             <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 grid grid-cols-11 items-center text-center gap-1">
                 <div class="col-span-5">
-                    <div id="score-modal-team1-label" class="text-xs font-extrabold text-slate-800 truncate mb-1.5">홍진경·탁수현</div>
+                    <div id="score-modal-team1-label" class="text-xs font-extrabold text-slate-800 truncate mb-1.5">홍진경·유카</div>
                     <div class="flex items-center justify-center gap-1.5">
                         <button type="button" onclick="stepQuickScore(1, -1)" class="w-8 h-8 rounded-lg bg-white border border-slate-300 font-black text-base btn-press">-</button>
                         <span id="score-modal-val1" class="text-2xl font-black text-court w-7">0</span>
@@ -709,7 +710,7 @@
                 </div>
                 <div class="col-span-1 text-sm font-black text-slate-400">:</div>
                 <div class="col-span-5">
-                    <div id="score-modal-team2-label" class="text-xs font-extrabold text-slate-800 truncate mb-1.5">지남미·민희숙</div>
+                    <div id="score-modal-team2-label" class="text-xs font-extrabold text-slate-800 truncate mb-1.5">길은아·이현경</div>
                     <div class="flex items-center justify-center gap-1.5">
                         <button type="button" onclick="stepQuickScore(2, -1)" class="w-8 h-8 rounded-lg bg-white border border-slate-300 font-black text-base btn-press">-</button>
                         <span id="score-modal-val2" class="text-2xl font-black text-court w-7">0</span>
@@ -791,7 +792,7 @@
                 <div class="flex items-center gap-2.5">
                     <img id="install-app-icon-preview" alt="앱 아이콘" class="w-12 h-12 rounded-2xl shadow-md border border-slate-200 bg-white">
                     <div>
-                        <h3 id="install-app-title" class="text-base font-black text-slate-900">하남여성회 테니스 앱</h3>
+                        <h3 id="install-app-title" class="text-base font-black text-slate-900">천지퀸즈 테니스 앱</h3>
                         <p class="text-xs text-slate-500">홈 화면에 앱처럼 아이콘 추가하기</p>
                     </div>
                 </div>
@@ -837,7 +838,7 @@
             </div>
 
             <div class="p-4 overflow-y-auto space-y-4 flex-1">
-                <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-3 space-y-2">
+                <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-3 space-y-2">
                     <div class="text-xs font-extrabold text-court">📌 현재 모임 기록을 목록에 추가 저장</div>
                     <div class="flex gap-1.5">
                         <input type="text" id="history-memo-input" placeholder="메모 입력 (예: 수요 정기모임, 월례대회)" class="flex-1 text-xs font-bold border border-slate-300 rounded-lg px-2.5 py-2 bg-white focus:outline-none focus:border-court">
@@ -874,19 +875,15 @@
     <textarea id="clipboard-helper" class="sr-only" aria-hidden="true"></textarea>
 
     <script>
-        const CLUB_NAME = '하남여성회';
-        const MULTI_CLUB_STORAGE_KEY = 'hanam_tennis_bracket_real_27_v5';
+        const CLUB_NAME = '천지퀸즈';
+        const MULTI_CLUB_STORAGE_KEY = 'cheonji_queens_tennis_bracket_15_v5';
 
         const DEFAULT_MEMBERS = [
-            { name: '홍진경', group: 'A' }, { name: '탁수현', group: 'A' }, { name: '지남미', group: 'A' },
-            { name: '민희숙', group: 'A' }, { name: '이기자', group: 'A' }, { name: '조정현', group: 'A' },
-            { name: '채수정', group: 'A' }, { name: '이영희', group: 'A' }, { name: '민영희', group: 'A' },
-            { name: '김은숙', group: 'A' }, { name: '조서영', group: 'A' }, { name: '채희솔', group: 'A' },
-            { name: '박예인', group: 'A' }, { name: '이명숙', group: 'B' }, { name: '배정선', group: 'B' },
-            { name: '김정선', group: 'B' }, { name: '유병해', group: 'B' }, { name: '박금순', group: 'B' },
-            { name: '백숙자', group: 'B' }, { name: '이지혜', group: 'B' }, { name: '김민정', group: 'B' },
-            { name: '이지영', group: 'B' }, { name: '이주영', group: 'B' }, { name: '임진', group: 'B' },
-            { name: '엄정화', group: 'B' }, { name: '박은영', group: 'B' }, { name: '이은미', group: 'B' }
+            { name: '홍진경', group: 'A' }, { name: '유카', group: 'A' }, { name: '길은아', group: 'A' },
+            { name: '박은정', group: 'A' }, { name: '조서영', group: 'A' }, { name: '서다인', group: 'A' },
+            { name: '이근영', group: 'A' }, { name: '최아름', group: 'A' }, { name: '이채용', group: 'A' },
+            { name: '최운경', group: 'A' }, { name: '정혜전', group: 'A' }, { name: '이주희', group: 'A' },
+            { name: '이현경', group: 'B' }, { name: '이지민', group: 'B' }, { name: '전채린', group: 'B' }
         ];
 
         let members = JSON.parse(JSON.stringify(DEFAULT_MEMBERS));
@@ -1246,7 +1243,7 @@
             document.getElementById('view-members').classList.toggle('hidden', tab !== 'members');
 
             const activeCls = 'py-3 text-sm sm:text-base font-black text-center border-b-4 border-[#FEE500] text-white bg-white/10 transition flex items-center justify-center';
-            const inactiveCls = 'py-3 text-sm sm:text-base font-bold text-center border-b-4 border-transparent text-blue-100 hover:text-white transition flex items-center justify-center';
+            const inactiveCls = 'py-3 text-sm sm:text-base font-bold text-center border-b-4 border-transparent text-amber-100 hover:text-white transition flex items-center justify-center';
 
             document.getElementById('tab-btn-match').className = tab === 'match' ? activeCls : inactiveCls;
             document.getElementById('tab-btn-members').className = tab === 'members' ? activeCls : inactiveCls;
@@ -1308,7 +1305,7 @@
             if (!listEl) return;
 
             if (records.length === 0) {
-                listEl.innerHTML = '<div class="text-[11px] text-slate-500 text-center py-3 bg-white rounded-lg border border-dashed border-blue-300">아직 저장된 월례대회·청백전 기록이 없습니다.</div>';
+                listEl.innerHTML = '<div class="text-[11px] text-slate-500 text-center py-3 bg-white rounded-lg border border-dashed border-amber-300">아직 저장된 월례대회·청백전 기록이 없습니다.</div>';
                 return;
             }
 
@@ -1317,7 +1314,7 @@
                     ? '<span class="bg-sky-100 text-sky-800 text-[10px] font-black px-1.5 py-0.5 rounded">청·백전</span>'
                     : '<span class="bg-emerald-100 text-emerald-800 text-[10px] font-black px-1.5 py-0.5 rounded">월례·일반</span>';
                 return `
-                    <div class="bg-white border border-blue-200 rounded-lg p-2 flex items-center justify-between gap-2">
+                    <div class="bg-white border border-amber-200 rounded-lg p-2 flex items-center justify-between gap-2">
                         <div class="min-w-0">
                             <div class="text-xs font-black text-slate-900 flex items-center gap-1 truncate">${typeBadge} <span>${rec.title}</span></div>
                             <div class="text-[10px] text-slate-500 font-bold mt-0.5">${rec.dateLabel} · ${rec.summaryText}</div>
@@ -1431,7 +1428,7 @@
             injuredAttendees.clear();
             attendanceScheduleMap = {};
             saveMembers(true);
-            showToast('✅ 하남여성회 기본 명단 27명(A조 13명, B조 14명)을 복원했습니다. (미선택 상태)');
+            showToast('✅ 천지퀸즈 기본 명단 15명(A조 12명, B조 3명)을 복원했습니다. (미선택 상태)');
         }
 
         function addTodayGuest() {
@@ -1551,7 +1548,7 @@
                         : (m.isGuest
                             ? (hasRank ? 'bg-emerald-50 border-emerald-500 text-emerald-950 shadow-2xs' : 'bg-emerald-50/70 border-emerald-300 text-emerald-950')
                             : (hasRank
-                                ? (timeTag ? 'bg-amber-50/80 border-amber-500 text-slate-900 shadow-2xs' : 'bg-blue-50 border-court text-court-dark shadow-2xs')
+                                ? (timeTag ? 'bg-amber-50/80 border-amber-500 text-slate-900 shadow-2xs' : 'bg-amber-50 border-court text-court-dark shadow-2xs')
                                 : 'bg-white border-slate-300 text-slate-800 hover:bg-slate-50'))
                 }`;
 
@@ -1834,7 +1831,7 @@
                 const isA = m.group === 'A';
                 const isChecked = checkedAttendees.includes(m.name);
                 const row = document.createElement('div');
-                row.className = `py-2.5 px-2 flex items-center justify-between gap-2 rounded-xl transition ${isChecked ? 'bg-blue-50/70' : ''}`;
+                row.className = `py-2.5 px-2 flex items-center justify-between gap-2 rounded-xl transition ${isChecked ? 'bg-amber-50/70' : ''}`;
                 row.innerHTML = `
                     <button type="button" onclick="toggleMemberAttendanceFromList('${m.name}')" class="flex-1 flex items-center gap-2.5 text-left btn-press">
                         <span class="w-6 h-6 rounded-lg border-2 flex items-center justify-center text-xs font-black transition ${
@@ -1953,7 +1950,7 @@
             box.innerHTML = previewBulkItems.map((item, idx) => {
                 const exists = members.some(m => m.name === item.name);
                 return `<button type="button" onclick="toggleBulkPreviewItem(${idx})" class="px-2.5 py-1.5 rounded-lg border text-xs font-extrabold transition ${
-                    item.checked ? 'bg-blue-100 border-court text-court-dark' : 'bg-white border-slate-200 text-slate-400 line-through'
+                    item.checked ? 'bg-amber-100 border-court text-court-dark' : 'bg-white border-slate-200 text-slate-400 line-through'
                 }">${item.checked ? '✓ ' : ''}${item.name}(${item.group})${exists ? '·기존' : ''}</button>`;
             }).join('');
         }
@@ -2333,7 +2330,7 @@
                     : '';
 
                 card.innerHTML = `
-                    <div class="${isLocked ? 'bg-amber-50/90' : 'bg-blue-50/90'} px-4 py-2.5 border-b border-slate-200 flex items-center justify-between gap-2">
+                    <div class="${isLocked ? 'bg-amber-50/90' : 'bg-slate-100/90'} px-4 py-2.5 border-b border-slate-200 flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
                             <span class="text-base font-black text-court-dark">제 ${rd.roundNum} 라운드</span>
                             ${joinBadge}
@@ -2398,7 +2395,7 @@
             const pool = getAllRosterPool();
             rosterBox.innerHTML = pool.map(m => `
                 <button type="button" onclick="replacePlayerWithRoster('${m.name}')" class="px-2.5 py-1.5 rounded-lg border text-xs font-extrabold transition btn-press ${
-                    m.name === currentName ? 'bg-court text-white border-court' : 'bg-white border-slate-200 text-slate-800 hover:bg-blue-50'
+                    m.name === currentName ? 'bg-court text-white border-court' : 'bg-white border-slate-200 text-slate-800 hover:bg-amber-50'
                 }">${m.name}${m.isGuest ? '(게)' : `(${m.group})`}</button>
             `).join('');
             document.getElementById('edit-player-modal').classList.remove('hidden');
@@ -2485,7 +2482,7 @@
                 chipsBox.innerHTML = '<span class="text-xs text-slate-400 py-1">미출석 정회원이 없습니다. 아래에 이름을 직접 입력해 주세요.</span>';
             } else {
                 chipsBox.innerHTML = unattended.map(m => `
-                    <button type="button" onclick="selectUnattendedForLateJoin('${m.name}', '${m.group}')" class="px-2.5 py-1 rounded-lg bg-white border border-slate-300 hover:border-court hover:bg-blue-50 text-xs font-extrabold text-slate-800 transition btn-press">
+                    <button type="button" onclick="selectUnattendedForLateJoin('${m.name}', '${m.group}')" class="px-2.5 py-1 rounded-lg bg-white border border-slate-300 hover:border-court hover:bg-amber-50 text-xs font-extrabold text-slate-800 transition btn-press">
                         + ${m.name}(${m.group})
                     </button>
                 `).join('');
@@ -3001,7 +2998,7 @@
 
                     return `
                         <div class="bg-white rounded-xl p-2.5 border border-slate-200 flex items-center justify-between gap-2">
-                            <span class="text-[11px] font-black text-court bg-blue-50 px-2 py-1 rounded-lg shrink-0">${ct.courtNum}코트</span>
+                            <span class="text-[11px] font-black text-court bg-amber-50 px-2 py-1 rounded-lg shrink-0">${ct.courtNum}코트</span>
                             <div class="flex-1 text-center text-xs sm:text-sm font-extrabold text-sky-800 bg-sky-50/70 py-1.5 px-1 rounded-lg">🔵 ${ct.team1[0]}·${ct.team1[1]} ${t1Win ? '👑' : ''}</div>
                             <button type="button" onclick="openQuickScoreModal(${rIdx}, ${cIdx}, 'cb')" class="px-3 py-1.5 rounded-xl font-black text-xs sm:text-sm shrink-0 transition btn-press ${
                                 hasScore ? 'bg-emerald-600 text-white shadow-2xs' : 'bg-slate-100 hover:bg-emerald-50 text-slate-700 border border-dashed border-slate-300'
@@ -3015,7 +3012,7 @@
                 const restHtml = restAll.length > 0 ? `<div class="text-xs font-bold text-slate-600 bg-white px-3 py-1.5 rounded-lg border border-slate-200">☕ 휴식: ${restAll.join(', ')}</div>` : '';
 
                 card.innerHTML = `
-                    <div class="bg-blue-50/80 px-3.5 py-2 border-b border-slate-200 text-sm font-black text-court-dark">청·백 대항전 제 ${rd.roundNum} 라운드</div>
+                    <div class="bg-amber-50/80 px-3.5 py-2 border-b border-slate-200 text-sm font-black text-court-dark">청·백 대항전 제 ${rd.roundNum} 라운드</div>
                     <div class="p-2.5 space-y-2">${rowsHtml}${restHtml}</div>
                 `;
                 roundsBox.appendChild(card);
@@ -3194,7 +3191,7 @@
 
                     return `
                         <div class="bg-white rounded-xl p-2.5 border border-slate-200 flex items-center justify-between gap-2">
-                            <span class="text-[11px] font-black text-court bg-blue-50 px-2 py-1 rounded-lg shrink-0">${ct.courtNum}코트</span>
+                            <span class="text-[11px] font-black text-court bg-amber-50 px-2 py-1 rounded-lg shrink-0">${ct.courtNum}코트</span>
                             <div class="flex-1 text-center text-xs sm:text-sm font-extrabold ${t1Win ? 'text-sky-700' : 'text-slate-800'}">${ct.team1[0]}·${ct.team1[1]} ${t1Win ? '👑' : ''}</div>
                             <button type="button" onclick="openQuickScoreModal(${rIdx}, ${cIdx}, 'regular')" class="px-3 py-1.5 rounded-xl font-black text-xs sm:text-sm shrink-0 transition btn-press ${
                                 hasScore ? 'bg-emerald-600 text-white shadow-2xs' : 'bg-slate-100 hover:bg-emerald-50 text-slate-700 border border-dashed border-slate-300'
@@ -3204,7 +3201,7 @@
                     `;
                 }).join('');
 
-                card.innerHTML = `<div class="bg-blue-50/80 px-3.5 py-2 border-b border-slate-200 text-sm font-black text-court-dark">제 ${rd.roundNum} 라운드</div><div class="p-2.5 space-y-2">${rowsHtml}</div>`;
+                card.innerHTML = `<div class="bg-amber-50/80 px-3.5 py-2 border-b border-slate-200 text-sm font-black text-court-dark">제 ${rd.roundNum} 라운드</div><div class="p-2.5 space-y-2">${rowsHtml}</div>`;
                 roundsBox.appendChild(card);
             });
         }
@@ -3223,7 +3220,7 @@
         }
 
         let latestScheduleDataUrl = '';
-        let latestScheduleFilename = '하남여성회_테니스_대진표.png';
+        let latestScheduleFilename = '천지퀸즈_테니스_대진표.png';
         let currentImageRange = 'all';
 
         function setImageRenderRange(range) {
@@ -3253,14 +3250,14 @@
             ctx.closePath();
         }
 
-        function drawHanamShieldOnCanvas(ctx, cx, cy, radius, alpha = 1) {
+        function drawQueensEmblemOnCanvas(ctx, cx, cy, radius, alpha = 1) {
             if (alpha < 1) {
                 const size = Math.ceil(radius * 2 + 20);
                 const off = document.createElement('canvas');
                 off.width = size;
                 off.height = size;
                 const octx = off.getContext('2d');
-                drawHanamShieldOnCanvas(octx, size / 2, size / 2, radius, 1);
+                drawQueensEmblemOnCanvas(octx, size / 2, size / 2, radius, 1);
                 ctx.save();
                 ctx.globalAlpha = alpha;
                 ctx.drawImage(off, cx - size / 2, cy - size / 2);
@@ -3282,76 +3279,60 @@
             ctx.shadowBlur = 0;
             ctx.shadowOffsetY = 0;
 
-            const s = radius / 58;
-            ctx.translate(cx - 60 * s, cy - 60 * s);
+            const s = radius / 55;
+            ctx.translate(cx, cy);
             ctx.scale(s, s);
 
             ctx.beginPath();
-            ctx.moveTo(18, 22);
-            ctx.lineTo(60, 12);
-            ctx.lineTo(102, 22);
-            ctx.lineTo(102, 58);
-            ctx.bezierCurveTo(102, 86, 60, 108, 60, 108);
-            ctx.bezierCurveTo(60, 108, 18, 86, 18, 58);
-            ctx.closePath();
-            ctx.fillStyle = '#F8F7F2';
-            ctx.fill();
-            ctx.lineWidth = 4.5;
-            ctx.strokeStyle = '#11224E';
+            ctx.arc(0, 0, 52, 0, Math.PI * 2);
+            ctx.lineWidth = 4;
+            ctx.strokeStyle = '#C59B43';
             ctx.stroke();
 
             ctx.beginPath();
-            ctx.moveTo(24, 27);
-            ctx.lineTo(60, 18);
-            ctx.lineTo(96, 27);
-            ctx.lineTo(96, 57);
-            ctx.bezierCurveTo(96, 81, 60, 101, 60, 101);
-            ctx.bezierCurveTo(60, 101, 24, 81, 24, 57);
-            ctx.closePath();
-            ctx.lineWidth = 2.6;
-            ctx.strokeStyle = '#D4AF37';
+            ctx.arc(0, 0, 46, 0, Math.PI * 2);
+            ctx.lineWidth = 1.4;
+            ctx.strokeStyle = '#C59B43';
             ctx.stroke();
 
+            ctx.fillStyle = '#C59B43';
             ctx.beginPath();
-            ctx.moveTo(27, 64);
-            ctx.lineTo(93, 64);
-            ctx.bezierCurveTo(90, 82, 60, 98, 60, 98);
-            ctx.bezierCurveTo(60, 98, 30, 82, 27, 64);
+            ctx.moveTo(-16, -21);
+            ctx.lineTo(-19, -34);
+            ctx.lineTo(-8, -27);
+            ctx.lineTo(0, -38);
+            ctx.lineTo(8, -27);
+            ctx.lineTo(19, -34);
+            ctx.lineTo(16, -21);
             ctx.closePath();
-            ctx.fillStyle = '#1D4ED8';
             ctx.fill();
 
-            ctx.strokeStyle = '#FFFFFF';
-            ctx.lineWidth = 2;
+            ctx.fillRect(-16, -19.5, 32, 2.5);
+
+            ctx.fillStyle = '#0F1E36';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.font = '700 8.5px Georgia, serif';
+            ctx.fillText('C H U N J I', 0, -8);
+
+            ctx.font = '900 18px Georgia, serif';
+            ctx.fillText('QUEENS', 0, 8);
+
             ctx.beginPath();
-            ctx.moveTo(60, 64); ctx.lineTo(60, 95);
-            ctx.moveTo(33, 76); ctx.lineTo(87, 76);
+            ctx.arc(0, 23, 5.5, 0, Math.PI * 2);
+            ctx.fillStyle = '#C59B43';
+            ctx.fill();
+
+            ctx.strokeStyle = '#C59B43';
+            ctx.lineWidth = 1.4;
+            ctx.beginPath();
+            ctx.moveTo(-24, 23); ctx.lineTo(-10, 23);
+            ctx.moveTo(10, 23); ctx.lineTo(24, 23);
             ctx.stroke();
 
-            ctx.strokeStyle = '#11224E';
-            ctx.lineWidth = 2;
-            ctx.strokeRect(27, 54, 66, 10);
-
-            ctx.fillStyle = '#11224E';
-            ctx.fillRect(38, 30, 11, 44);
-            ctx.fillRect(71, 30, 11, 44);
-            ctx.fillRect(49, 48, 22, 7);
-
-            ctx.beginPath();
-            ctx.moveTo(28, 72);
-            ctx.quadraticCurveTo(68, 54, 94, 24);
-            ctx.quadraticCurveTo(74, 60, 28, 72);
-            ctx.closePath();
-            ctx.fillStyle = '#D4AF37';
-            ctx.fill();
-
-            ctx.beginPath();
-            ctx.arc(94, 15, 9, 0, Math.PI * 2);
-            ctx.fillStyle = '#D4AF37';
-            ctx.fill();
-            ctx.lineWidth = 1.5;
-            ctx.strokeStyle = '#FFFFFF';
-            ctx.stroke();
+            ctx.fillStyle = '#0F1E36';
+            ctx.font = '700 6.8px "Noto Sans KR", sans-serif';
+            ctx.fillText('TENNIS CLUB', 0, 36);
 
             ctx.restore();
         }
@@ -3390,48 +3371,48 @@
             ctx.scale(scale, scale);
 
             const bgGrad = ctx.createLinearGradient(0, 0, 0, totalH);
-            bgGrad.addColorStop(0, '#F1F5FB');
-            bgGrad.addColorStop(1, '#E8EEF8');
+            bgGrad.addColorStop(0, '#FBF9F5');
+            bgGrad.addColorStop(1, '#F3EFE6');
             ctx.fillStyle = bgGrad;
             ctx.fillRect(0, 0, logicalW, totalH);
 
-            drawHanamShieldOnCanvas(ctx, logicalW / 2, headerH + (totalH - headerH) / 2, 215, 0.04);
+            drawQueensEmblemOnCanvas(ctx, logicalW / 2, headerH + (totalH - headerH) / 2, 215, 0.04);
 
             const headerGrad = ctx.createLinearGradient(0, 0, logicalW, headerH);
-            headerGrad.addColorStop(0, '#0A1533');
-            headerGrad.addColorStop(0.55, '#11224E');
-            headerGrad.addColorStop(1, '#1D4ED8');
+            headerGrad.addColorStop(0, '#091324');
+            headerGrad.addColorStop(0.55, '#0F1E36');
+            headerGrad.addColorStop(1, '#1C355E');
             ctx.fillStyle = headerGrad;
             ctx.fillRect(0, 0, logicalW, headerH);
 
-            ctx.fillStyle = '#D4AF37';
+            ctx.fillStyle = '#C59B43';
             ctx.fillRect(0, headerH - 5, logicalW, 5);
 
             ctx.beginPath();
             ctx.arc(82, headerH / 2, 54, 0, Math.PI * 2);
-            ctx.strokeStyle = 'rgba(212, 175, 55, 0.75)';
+            ctx.strokeStyle = 'rgba(197, 155, 67, 0.8)';
             ctx.lineWidth = 2.5;
             ctx.stroke();
-            drawHanamShieldOnCanvas(ctx, 82, headerH / 2, 48, 1);
+            drawQueensEmblemOnCanvas(ctx, 82, headerH / 2, 48, 1);
 
-            ctx.fillStyle = '#F3DFA2';
+            ctx.fillStyle = '#E8CE8E';
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
-            ctx.font = '800 14px Inter, "Noto Sans KR", sans-serif';
-            ctx.fillText('OFFICIAL MATCH SCHEDULE · HANAM WOMEN TENNIS', logicalW / 2 + 24, 34);
+            ctx.font = '800 14px Georgia, "Noto Sans KR", serif';
+            ctx.fillText('CHUNJI QUEENS TENNIS CLUB · OFFICIAL SCHEDULE', logicalW / 2 + 24, 34);
 
             ctx.fillStyle = '#FFFFFF';
             ctx.font = '900 38px "Noto Sans KR", sans-serif';
             ctx.fillText(`${CLUB_NAME} 테니스 대진표`, logicalW / 2 + 24, 78);
 
-            ctx.fillStyle = 'rgba(255, 255, 255, 0.16)';
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.14)';
             drawRoundedRect(ctx, logicalW / 2 - 146, 118, 340, 38, 19);
             ctx.fill();
-            ctx.strokeStyle = 'rgba(255, 255, 255, 0.35)';
+            ctx.strokeStyle = 'rgba(232, 206, 142, 0.45)';
             ctx.lineWidth = 1.2;
             ctx.stroke();
 
-            ctx.fillStyle = '#DBEAFE';
+            ctx.fillStyle = '#FEF3C7';
             ctx.font = '700 20px "Noto Sans KR", sans-serif';
             ctx.fillText(`📅 ${dateLabel}`, logicalW / 2 + 24, 137);
 
@@ -3444,7 +3425,7 @@
                 const cardH = roundHeaderH + 18 + courtsBlockH + restBlockH + 20;
 
                 ctx.save();
-                ctx.shadowColor = 'rgba(17, 34, 78, 0.12)';
+                ctx.shadowColor = 'rgba(15, 30, 54, 0.12)';
                 ctx.shadowBlur = 16;
                 ctx.shadowOffsetY = 6;
                 ctx.fillStyle = '#FFFFFF';
@@ -3453,44 +3434,44 @@
                 ctx.restore();
 
                 ctx.lineWidth = 1.8;
-                ctx.strokeStyle = '#C7D6EE';
+                ctx.strokeStyle = '#DDD3BD';
                 drawRoundedRect(ctx, cardX, curY, cardW, cardH, 20);
                 ctx.stroke();
 
                 ctx.save();
                 drawRoundedRect(ctx, cardX, curY, cardW, cardH, 20);
                 ctx.clip();
-                ctx.fillStyle = '#EEF3FB';
+                ctx.fillStyle = '#F7F3EA';
                 ctx.fillRect(cardX, curY, cardW, roundHeaderH);
-                ctx.fillStyle = '#11224E';
+                ctx.fillStyle = '#C59B43';
                 ctx.fillRect(cardX, curY, 8, roundHeaderH);
                 ctx.restore();
 
                 ctx.beginPath();
                 ctx.moveTo(cardX, curY + roundHeaderH);
                 ctx.lineTo(cardX + cardW, curY + roundHeaderH);
-                ctx.strokeStyle = '#D2DFF2';
+                ctx.strokeStyle = '#E5DEC9';
                 ctx.lineWidth = 1.5;
                 ctx.stroke();
 
-                ctx.fillStyle = '#0A1533';
+                ctx.fillStyle = '#0F1E36';
                 ctx.textAlign = 'left';
                 ctx.font = '900 26px "Noto Sans KR", sans-serif';
                 ctx.fillText(`제 ${rd.roundNum} 라운드`, cardX + 26, curY + roundHeaderH / 2 + 1);
 
                 const rightInfo = rd.newlyJoined && rd.newlyJoined.length > 0
                     ? `⏰ ${rd.newlyJoined.join(', ')} 합류`
-                    : `🎾 ${rd.courts.length}개 코트 진행`;
+                    : `👑 ${rd.courts.length}개 코트 진행`;
                 ctx.font = '800 17px "Noto Sans KR", sans-serif';
                 const pillW = ctx.measureText(rightInfo).width + 28;
                 drawRoundedRect(ctx, cardX + cardW - pillW - 20, curY + (roundHeaderH - 32) / 2, pillW, 32, 16);
                 ctx.fillStyle = '#FFFFFF';
                 ctx.fill();
-                ctx.strokeStyle = '#B8CBE8';
+                ctx.strokeStyle = '#D4C5A3';
                 ctx.lineWidth = 1.2;
                 ctx.stroke();
 
-                ctx.fillStyle = '#11224E';
+                ctx.fillStyle = '#0F1E36';
                 ctx.textAlign = 'center';
                 ctx.fillText(rightInfo, cardX + cardW - pillW / 2 - 20, curY + roundHeaderH / 2 + 1);
 
@@ -3498,19 +3479,19 @@
                 const innerX = cardX + 18, innerW = cardW - 36;
 
                 rd.courts.forEach(ct => {
-                    ctx.fillStyle = '#F8FAFD';
+                    ctx.fillStyle = '#FCFBF8';
                     drawRoundedRect(ctx, innerX, rowY, innerW, courtRowH, 15);
                     ctx.fill();
                     ctx.lineWidth = 1.5;
-                    ctx.strokeStyle = '#DCE6F5';
+                    ctx.strokeStyle = '#E8E2D2';
                     ctx.stroke();
 
                     const badgeW = 96, badgeH = 44, badgeX = innerX + 14, badgeY = rowY + (courtRowH - badgeH) / 2;
-                    ctx.fillStyle = '#11224E';
+                    ctx.fillStyle = '#0F1E36';
                     drawRoundedRect(ctx, badgeX, badgeY, badgeW, badgeH, 12);
                     ctx.fill();
 
-                    ctx.fillStyle = '#FFFFFF';
+                    ctx.fillStyle = '#F5DFB0';
                     ctx.textAlign = 'center';
                     ctx.font = '900 21px "Noto Sans KR", sans-serif';
                     ctx.fillText(`${ct.courtNum}코트`, badgeX + badgeW / 2, badgeY + badgeH / 2 + 1);
@@ -3522,11 +3503,11 @@
                     const midLabel = hasScore ? `${ct.score1} : ${ct.score2}` : 'VS';
                     const midW = hasScore ? 84 : 54;
 
-                    ctx.fillStyle = hasScore ? '#059669' : '#E2EAF6';
+                    ctx.fillStyle = hasScore ? '#059669' : '#EFE8D5';
                     drawRoundedRect(ctx, matchCenterX - midW / 2, rowCenterY - 18, midW, 36, 18);
                     ctx.fill();
 
-                    ctx.fillStyle = hasScore ? '#FFFFFF' : '#11224E';
+                    ctx.fillStyle = hasScore ? '#FFFFFF' : '#0F1E36';
                     ctx.textAlign = 'center';
                     ctx.font = '900 18px "Inter", "Noto Sans KR", sans-serif';
                     ctx.fillText(midLabel, matchCenterX, rowCenterY);
@@ -3559,13 +3540,13 @@
                 curY += cardH + roundGap;
             });
 
-            ctx.fillStyle = '#DCE6F5';
+            ctx.fillStyle = '#EBE3D0';
             drawRoundedRect(ctx, 28, totalH - 52, logicalW - 56, 36, 18);
             ctx.fill();
-            ctx.fillStyle = '#11224E';
+            ctx.fillStyle = '#0F1E36';
             ctx.textAlign = 'center';
             ctx.font = '800 17px "Noto Sans KR", sans-serif';
-            ctx.fillText(`즐겁고 안전한 테니스 되세요! 🎾 ${CLUB_NAME} 테니스 클럽`, logicalW / 2, totalH - 34);
+            ctx.fillText(`즐겁고 안전한 테니스 되세요! 👑 ${CLUB_NAME} 테니스 클럽`, logicalW / 2, totalH - 34);
 
             latestScheduleDataUrl = canvas.toDataURL('image/png');
             document.getElementById('generated-schedule-img').src = latestScheduleDataUrl;
@@ -3635,9 +3616,9 @@
             c.width = 512;
             c.height = 512;
             const ctx = c.getContext('2d');
-            ctx.fillStyle = '#11224E';
+            ctx.fillStyle = '#0F1E36';
             ctx.fillRect(0, 0, 512, 512);
-            drawHanamShieldOnCanvas(ctx, 256, 256, 210, 1);
+            drawQueensEmblemOnCanvas(ctx, 256, 256, 210, 1);
             return c.toDataURL('image/png');
         }
 
@@ -3657,8 +3638,8 @@
                     short_name: `${CLUB_NAME} 테니스`,
                     start_url: location.href,
                     display: 'standalone',
-                    background_color: '#11224E',
-                    theme_color: '#11224E',
+                    background_color: '#0F1E36',
+                    theme_color: '#0F1E36',
                     icons: [{ src: iconUrl, sizes: '512x512', type: 'image/png' }]
                 };
                 const manifestBlob = new Blob([JSON.stringify(manifestObj)], { type: 'application/manifest+json' });
